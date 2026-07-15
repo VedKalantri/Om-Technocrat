@@ -439,6 +439,7 @@ ul {
   letter-spacing: 0.12em;
   padding: var(--space-1) 0;
   position: relative;
+  cursor: pointer;
 }
 
 .nav-link::before {
