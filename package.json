@@ -1,0 +1,11 @@
+{
+  "name": "om-technocrat-site",
+  "version": "1.0.0",
+  "description": "Production website for OM Technocrat Pvt. Ltd.",
+  "scripts": {
+    "dev": "npx http-server -p 8080"
+  },
+  "keywords": [],
+  "author": "OM Technocrat",
+  "license": "ISC"
+}
